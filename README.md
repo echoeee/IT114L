@@ -1,2 +1,2 @@
 # IT114L
-Web Systems and Technologies (Laboratory)
+Repository for Web Systems and Technologies (Laboratory)
